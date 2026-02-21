@@ -1,0 +1,7 @@
+package exceptions;
+
+public class CodigoDuplicadoException extends RuntimeException {
+  public CodigoDuplicadoException(String message) {
+    super(message);
+  }
+}
